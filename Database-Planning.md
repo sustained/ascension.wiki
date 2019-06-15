@@ -1,5 +1,3 @@
-# Database Planning
-
 Figuring out how the database should be laid out. Includes example data.
 
 # Users table
@@ -30,7 +28,7 @@ Figuring out how the database should be laid out. Includes example data.
 | 4  | 1        | 1         | a, an       | ett    | TIMESTAMP  | TIMESTAMP  |
 
 * :exclamation: We haven't yet planned for synonyms/alternative answers, or typo detection.
-* :exclamation: We don't have any concept of attributes yet, like Memrise (e.g. gender, part of speech, ...). Idelly we want to support custom/arbitrary attributes too so we need to think about this one.
+* :exclamation: We don't have any concept of attributes yet, like Memrise (e.g. gender, part of speech, ...). Ideally we want to support custom/arbitrary attributes too so we need to think about this one.
 
 # Sessions table
 
